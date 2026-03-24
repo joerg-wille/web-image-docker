@@ -1,0 +1,6 @@
+# All generated build output (class files, wasm, js loader, index.html)
+# Created on demand by the build scripts, one subdirectory per example.
+dist/
+
+# macOS metadata
+.DS_Store
